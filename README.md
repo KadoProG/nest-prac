@@ -6,8 +6,8 @@
 
 ```shell
 cp .env.example .env
-yarn
-yarn start # launching server
+npm ci
+npm start # launching server
 ```
 
 ## ファイルの構造要約
@@ -71,33 +71,33 @@ yarn start # launching server
 ## Installation
 
 ```bash
-$ yarn install
+$ npm ci
 ```
 
 ## Running the app
 
 ```bash
 # development
-$ yarn run start
+$ npm run start
 
 # watch mode
-$ yarn run start:dev
+$ npm run start:dev
 
 # production mode
-$ yarn run start:prod
+$ npm run start:prod
 ```
 
 ## Test
 
 ```bash
 # unit tests
-$ yarn run test
+$ npm run test
 
 # e2e tests
-$ yarn run test:e2e
+$ npm run test:e2e
 
 # test coverage
-$ yarn run test:cov
+$ npm run test:cov
 ```
 
 ## Support
